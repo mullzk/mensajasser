@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 set :application, "mensajasser"
-set :repo_url, "git@github.com:mullzk/mensajasser.git"
+set :repo_url, "https://github.com/mullzk/mensajasser.git"
 set :linked_dirs, %w[log tmp/pids public/system]
 set :keep_releases, 5
 

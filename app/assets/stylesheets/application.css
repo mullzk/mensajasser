@@ -54,38 +54,11 @@ tr.new_entry_row {
 th {
   text-align: left;
 }
-table.simple,
-table.simple tr,
-table.simple td,
-table.simple th {
-  border: black thin solid;
-  border-collapse: collapse;
-  padding: 2px;
-  vertical-align: top;
-}
-table.simple tr.total,
-table.simple tr.total td {
-  border-bottom: black thick solid;
-  border-top: black 3px double;
-  font-weight: bold;
-}
 table a {
   color: black;
 }
-table.decent a {
-  color: black;
-  text-decoration: none;
-}
-table.decent a:before {
-  content: ">";
-}
 .number {
   text-align: right;
-}
-
-tr.space_above_and_beyond td {
-  padding-top: 10px;
-  padding-bottom: 10px;
 }
 
 /* ---- Navigation, headings, rankings (formerly mensajasser_styles.scss) ---- */
